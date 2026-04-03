@@ -1,0 +1,115 @@
+# Exported by Open CASCADE Technology [dev.opencascade.org]
+newmtl nio_ep9_paint
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/paint_nio_light_blue.png
+newmtl nio_ep9_paint_carbon
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/common_carbon05_black_diff.png
+newmtl generic_windows_2
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/common_glass_combi_diffuse.png
+newmtl nio_ep9_misc
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/nio_ep9_misc_diff.png
+newmtl nio_ep9_grille
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/nio_ep9_grille_diff.png
+newmtl nio_ep9_chassis_carbon
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/common_carbon05_black_diff.png
+newmtl nio_ep9_badges
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/nio_ep9_badges_diff.png
+newmtl nio_ep9_disc
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/nio_ep9_disc_diff.png
+newmtl nio_ep9_lights
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/nio_ep9_lights_diff.png
+newmtl nio_ep9_lightglass
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/nio_ep9_lights_diff.png
+newmtl nio_ep9_tread
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/common_tread_diff.png
+newmtl nio_ep9_tire
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/common_tire_diff.png
+newmtl nio_ep9_wheel
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/nio_ep9_wheel_diff.png
+newmtl generic_lcd
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/display_nio_ep9.png
+newmtl nio_ep9_cockpit
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/nio_ep9_cockpit_diff.png
+newmtl nio_ep9_leather1
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/common_leather02_medium_grey_diff.png
+newmtl nio_ep9_leather2_stitching
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/common_leather02_nero_stitching2_white_diff.png
+newmtl nio_ep9_leather2
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/common_leather02_nero_diff.png
+newmtl nio_ep9_sw
+Ka 0.588000 0.588000 0.588000
+Kd 0.588000 0.588000 0.588000
+Ks 0.900000 0.900000 0.900000
+Ns 0.000000
+map_Kd nio_ep9_textures/nio_ep9_swheel_diff.png
